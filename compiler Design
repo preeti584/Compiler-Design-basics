@@ -1,0 +1,28 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+    int a,b,result;
+    char op;
+    cout<<"enter the numbers";
+    cin>>a>>op>>b;
+    switch(op)
+    {
+        case '+':
+        result= a+b;
+        break;
+        case'-':
+        result =a-b;
+        break;
+        case '*':
+        result =a*b;
+        break;
+        case'/':
+        result = a/b;
+        break;
+        default:
+        cout<<"invalid";
+    }
+        cout<<a<<op<<b<<"="<<result;
+      return 0;
+}
